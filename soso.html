@@ -1,0 +1,246 @@
+بحبك وبموت فيكي ي حبيبه عنيا
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Yasmin 🎂</title>
+
+<style>
+
+/* الخلفية */
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:url("./4.jpg") no-repeat center center/cover;
+  overflow-x:hidden;
+  text-align:center;
+  color:white;
+}
+
+/* طبقة تغميق */
+.overlay{
+  background:rgba(0,0,0,0.5);
+  min-height:100vh;
+  padding:20px;
+}
+
+/* الظرف */
+.envelope{
+  width:200px;
+  height:130px;
+  background:red;
+  margin:150px auto;
+  position:relative;
+  cursor:pointer;
+  border-radius:10px;
+  box-shadow:0 0 20px rgba(73, 2, 2, 0.5);
+}
+
+.envelope:before{
+  content:"";
+  position:absolute;
+  top:-65px;
+  left:0;
+  width:0;
+  height:0;
+  border-left:100px solid transparent;
+  border-right:100px solid transparent;
+  border-bottom:65px solid darkred;
+}
+
+/* الرسالة */
+.message{
+  display:none;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  padding:20px;
+  margin:20px auto;
+  width:80%;
+  border-radius:20px;
+  font-size:20px;
+  line-height:1.8;
+}
+
+/* الجاليري */
+.gallery{
+  display:none;
+  margin-top:30px;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+}
+
+.card{
+  background:rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  border-radius:15px;
+  padding:10px;
+  width:220px;
+}
+
+.card img,
+.card video{
+  width:100%;
+  border-radius:10px;
+}
+    
+    /* Floating Music Player Icon */
+    .music-player {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background: rgba(255, 192, 203, 0.7);
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        transition: transform 0.2s ease;
+        z-index: 2;
+    }
+
+    .music-player:hover {
+        transform: scale(1.1);
+    }
+
+    .music-player svg {
+        fill: #fff;
+        width: 30px;
+        height: 30px;
+    }
+
+/* النجوم */
+.star{
+  position:fixed;
+  top:-10px;
+  width:5px;
+  height:5px;
+  background:yellow;
+  border-radius:50%;
+  animation:fall linear forwards;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(100vh);
+    opacity:0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+  <!-- الظرف -->
+  <div class="envelope" onclick="openLetter()"></div>
+
+  <!-- الرسالة -->
+  <div class="message" id="message">
+<h3> <i>ياسمين…
+مش عارفة أبدأ كلامي ازاي، لأن مهما كتبت مش هعرف أوصف مكانتك عندي بجد.
+إنتي مش بس صاحبتي… إنتي الأمان، وإنتي الراحة، وإنتي الحتة الحلوة اللي في أيامي.
+
+كل ذكرى بينا محفورة جوايا…
+ضحكتنا اللي من غير سبب، كلامنا اللي بيطول بالساعات،
+وحتى زعلنا من بعض… عمره ما كان بيكمل يوم،
+لأن ببساطة إحنا أقوى من أي حاجة تزعلنا.
+
+إنتي الشخص اللي لما الدنيا بتضيق بيا…
+بجري أحكيله من غير ما أفكر،
+وعارفة إنك هتسمعيني وتفهميني حتى لو معرفتش أشرح.
+
+وجودك في حياتي نعمة كبيرة أوي،
+نعمة بحمد ربنا عليها في كل وقت،
+لأن مش سهل حد يلاقي روح شبهه كده.
+
+نفسي أفضل أشوفك دايمًا مبسوطة وناجحة،
+وكل أحلامك بتتحقق واحدة واحدة،
+ونفضل سوا نعدي كل مرحلة في حياتنا إيد في إيد.
+
+ومهما الأيام لفت بينا،
+ومهما كبرنا واتشغلنا…
+أوعدك إن مكانك عندي عمره ما هيتغير.
+
+هتفضلي صاحبتي، وسندي، وضهري،
+والبنت اللي بعتبرها أختي اللي مجبتهاش أمي 🤍
+
+كل سنة وانتي طيبة يا أجمل ياسمين في حياتي 🌸
+وكل سنة وضحكتك منورة دنيتي…
+وكل سنة وإنتي معايا وقريبة من قلبي كده دايمًا 🎂💖
+
+بحبك أوي… أكتر ما الكلام نفسه يقدر يوصف 💌
+ </i></h3>
+  </div>
+
+  <!-- الصور -->
+  <div class="gallery" id="gallery">
+    <div class="card"><img src="./1.jpg"></div>
+    <div class="card"><img src="./2.jpg"></div>
+    <div class="card"><img src="./3.jpg"></div>
+    <div class="card"><img src="./4.jpg"></div>
+    <div class="card"><img src="./5.jpg"></div>
+    <div class="card"><img src="./6.jpg"></div>
+    <div class="card"><img src="./7.jpg"></div>
+    <div class="card"><img src="./8.jpg"></div>
+    <div class="card"><img src="./9.jpg"></div>
+    <div class="card"><img src="./10.jpg"></div>
+    <div class="card"><img src="./1.jpg"></div>
+</div>
+    <!-- فيديوهات -->
+    <div class="card">
+      <video controls src="./IMG_5596.MP4"></video>
+    </div>
+
+    <div class="card">
+      <video controls src="./IMG_5597.MP4"></video>
+    </div>
+
+    <div class="card">
+      <video controls src="./IMG_5598.MP4"></video>
+  </div>
+<div>
+    <video controls src="./IMG_5617.MP4"></video>
+</div>
+
+
+<!-- الأغنية -->
+ <div class="music-player" onclick="toggleMusic()">
+    <svg viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+</div>
+<audio controls id="song" src="./Kol.Sana-Mahmoud.EL3esaly-MaTb3aa.Com (1).mp3"></audio>
+
+<script>
+
+/* فتح الظرف */
+function openLetter(){
+  document.getElementById("message").style.display="block";
+  document.getElementById("gallery").style.display="flex";
+  document.getElementById("song").play();
+}
+
+/* نجوم نازلة */
+function createStar(){
+  const star=document.createElement("div");
+  star.className="star";
+  star.style.left=Math.random()*100+"vw";
+  star.style.animationDuration=(2+Math.random()*3)+"s";
+  document.body.appendChild(star);
+
+  setTimeout(()=>{
+    star.remove();
+  },5000);
+}
+
+setInterval(createStar,200);
+
+</script>
+
+</body>
+</html>
+
